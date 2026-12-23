@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sun: Plug-in Solar &amp; Monitor – Privacy Policy</title>
+<style>
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; color: #0b1430; background: #f6f9ff; }
+  h1 { font-size: 28px; line-height: 1.2; margin-bottom: 4px; }
+  h2 { font-size: 19px; margin-top: 32px; }
+  .muted { color: #4a5578; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid #dfe5f2; }
+  a { color: #0369a1; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p class="muted">Sun: Plug-in Solar &amp; Monitor (Android, package com.kozotechnology.sunpluginsolar) · Kozo Technology · Last updated 22 December 2026</p>
+
+<p>Sun helps you plan, check the rules for, and watch a plug-in ("balcony") solar system. The app has no account and no server of its own: your plan, your energy history and your settings stay on your phone. This page explains what the app does with data, and which outside services it talks to.</p>
+
+<h2>1. Data that stays on your phone</h2>
+<ul>
+  <li><b>Your place:</b> a city you pick from a list (or the one guessed from your phone's time zone). The app does not use GPS or ask for the location permission.</li>
+  <li><b>Your plan:</b> panels, mounting, inverter, household use, prices, and the skyline you scan.</li>
+  <li><b>Your energy history:</b> daily totals, meter readings you type in, records and achievements.</li>
+  <li><b>Your device settings:</b> the address of your inverter, smart plug or Home Assistant, and a Home Assistant access token if you enter one. The token is only ever sent to the Home Assistant address you typed; if that address starts with http:// rather than https://, it travels unencrypted on your home network, as it does for Home Assistant's own app on such an address.</li>
+  <li><b>Guide progress:</b> the steps and checklist items you tick. Text you type into the letter generator is not saved.</li>
+</ul>
+<p>Uninstalling the app, or clearing its storage, deletes all of it. The energy history can also be cleared in <i>Me → Clear energy history</i>.</p>
+
+<h2>2. Camera and sensors</h2>
+<p>Sun Scan uses the camera, the compass and the motion sensors to trace the skyline around your balcony. The camera picture is analysed on the phone, live, and is never saved or sent anywhere. The camera permission is asked only when you open Sun Scan.</p>
+
+<h2>3. Your solar devices on your home network</h2>
+<p>If you connect a device (Shelly, OpenDTU, AhoyDTU, APsystems EZ1 or Home Assistant), the app reads its power and energy values directly over your Wi-Fi, and nowhere else. On Android 17 and later the app asks for the local network permission for this. Finding devices uses the standard network service discovery on your Wi-Fi.</p>
+
+<h2>4. Outside services the app contacts</h2>
+<p>These requests carry the approximate coordinates of the city you chose (rounded to about 1 km), and the app's name and version. They carry nothing that identifies you.</p>
+<table>
+  <tr><th>Service</th><th>What for</th><th>Sent</th></tr>
+  <tr><td><a href="https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis_en">PVGIS</a> (European Commission, JRC)</td><td>A typical weather year for the yield report</td><td>Coordinates</td></tr>
+  <tr><td><a href="https://api.met.no/">MET Norway</a></td><td>The weather forecast for the solar forecast</td><td>Coordinates</td></tr>
+  <tr><td><a href="https://brightsky.dev/">Bright Sky</a> (data from Deutscher Wetterdienst)</td><td>The solar forecast in Germany, Austria and Switzerland</td><td>Coordinates</td></tr>
+  <tr><td><a href="https://www.awattar.de/">aWATTar</a></td><td>Hourly market electricity prices, only if you turn on "Dynamic tariff" (Germany and Austria)</td><td>Nothing (no location; the country only picks the server)</td></tr>
+  <tr><td>GitHub Pages (this website)</td><td>At most once a week, a newer copy of the plug-in solar rules</td><td>Nothing but the request</td></tr>
+</table>
+<p>Like any web request, these services see your IP address. Their own privacy policies apply.</p>
+
+<h2>5. Advertising and consent (Google AdMob)</h2>
+<p>The app is free and shows ads from Google AdMob: a native ad card on the Energy and Guide tabs, an optional video ad that unlocks the Pro tools for 24 hours, and at most one full-screen ad after a PDF export. There are never ads over the camera, the 3D Studio or the live view on Home.</p>
+<p><b>European Economic Area, UK and Switzerland:</b> on first launch, before any ad is requested, the app asks for your consent through Google's certified consent management platform (the User Messaging Platform). Personalised ads are shown only if you consent; otherwise you may see limited, non-personalised ads, and every feature still works.</p>
+<p><b>United States:</b> if you live in a US state with a consumer privacy law (such as California), you can opt out of the "sale" or "sharing" of your personal information for targeted advertising in <i>Me → Privacy options</i>.</p>
+<p><b>Change your choice at any time:</b> open <i>Me → Privacy options</i> in the app.</p>
+<p>The Google Mobile Ads SDK may collect and share the device's advertising ID, approximate location derived from the IP address, app interactions, and crash and performance data, for advertising, analytics and fraud prevention. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
+
+<h2>6. Notifications</h2>
+<p>If you turn on the evening forecast, the app asks for the notification permission and shows one notification a day with tomorrow's solar forecast. It is worked out on the phone.</p>
+
+<h2>7. Children</h2>
+<p>The app is meant for adults planning a solar system and is not directed at children under 13 (16 in the EEA).</p>
+
+<h2>8. Your rights</h2>
+<p>Kozo Technology does not receive or store your data, so there is nothing for us to give you, correct or delete: you control it on your phone. For the data Google processes for ads, use the privacy options in the app and Google's own tools.</p>
+
+<h2>9. Not advice</h2>
+<p>The yield estimates, forecasts, rules and letters in the app are guidance, not legal, financial or electrical advice. Check the rules with your grid operator or utility before you buy or install anything.</p>
+
+<h2>10. Changes and contact</h2>
+<p>If this policy changes, the new version is published on this page with a new "Last updated" date.</p>
+<p>Developer: Kozo Technology. Questions about this policy or the app: <a href="mailto:kozo.technology@gmail.com">kozo.technology@gmail.com</a></p>
+</body>
+</html>
